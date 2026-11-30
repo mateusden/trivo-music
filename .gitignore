@@ -1,0 +1,24 @@
+# Dependências
+node_modules/
+
+# Compilação
+dist/
+*.tsbuildinfo
+
+# Configuração e segredos
+.env
+.env.*
+!.env.example
+
+# Dados locais
+data/
+music/downloads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema e editor
+.DS_Store
+.idea/
+.vscode/

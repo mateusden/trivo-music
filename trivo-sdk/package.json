@@ -1,0 +1,28 @@
+{
+  "name": "@trivo/sdk",
+  "version": "0.3.0",
+  "description": "SDK oficial do Trivo para Apps em JavaScript/TypeScript.",
+  "license": "Apache-2.0",
+  "homepage": "https://developers.trivo.app.br/documentacao",
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "sideEffects": false,
+  "dependencies": {
+    "zod": "^4.6.2"
+  }
+}

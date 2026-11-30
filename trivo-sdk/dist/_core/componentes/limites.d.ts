@@ -1,0 +1,23 @@
+export declare const LIMITES_DE_COMPONENTE: {
+    readonly tituloDoCartao: 256;
+    readonly descricaoDoCartao: 4000;
+    readonly camposPorCartao: 25;
+    readonly nomeDeCampo: 256;
+    readonly valorDeCampo: 1024;
+    readonly rodape: 2048;
+    readonly nomeDoAutor: 256;
+    readonly cartoesPorMensagem: 10;
+    readonly linhas: 5;
+    readonly blocos: 15;
+    readonly itensPorLinha: 5;
+    readonly opcoesPorSelecao: 25;
+    readonly camposPorModal: 5;
+    readonly id: 100;
+    readonly rotulo: 80;
+    readonly descricao: 100;
+    readonly titulo: 80;
+    readonly textoDeCampo: 4000;
+    readonly url: 2048;
+    readonly bytesDosBlocos: number;
+};
+export type LimitesDeComponente = typeof LIMITES_DE_COMPONENTE;

@@ -1,0 +1,10 @@
+export type { AnexoPublico, CanalDoEvento, CargoDoEvento, EventoDeReacao, EventoDoTrivo, InteracaoDoEvento, MensagemPublica, } from "./eventos/catalogo.js";
+export type { CodigoDeFechamento } from "./eventos/fechamento.js";
+export type { IntentDoGateway } from "./eventos/intents.js";
+export type { CodigoDeErro } from "./erros/catalogo.js";
+export type { EmojiDeReacao, ReacaoAgregada } from "./reacoes.js";
+export type { Permissao } from "./permissoes/modelo.js";
+export type { ComponentesDaMensagem, ModalDeApp } from "./componentes/vocabulario.js";
+export type { EstadoDaInteracao, TipoDeInteracao } from "./interacoes/vocabulario.js";
+export type { OpcaoDeComando, SugestoesDoAutocompletar, TipoDeComando, } from "./comandos/vocabulario.js";
+export { INTENTS_DO_GATEWAY, TIPOS_FORA_DE_INTENT } from "./eventos/intents.js";
